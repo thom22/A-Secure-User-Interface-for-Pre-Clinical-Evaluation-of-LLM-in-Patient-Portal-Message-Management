@@ -17,3 +17,34 @@ Abstract
 **Discussion**: This framework offers a practical path to study AI behavior on real, de-identified messages without touching live EHR workflows. It supports exploratory testing, prompt iteration, and comparative analyses, including LLM prompts versus baseline models, while preserving governance boundaries. We discuss design choices, safety controls, and limits of a sandbox approach.
 
 **Conclusions**: A secure, UI-based sandbox enables health-system teams to evaluate AI use cases for patient-portal messaging before clinical integration. The goal is not to assume benefit but to generate evidence about feasibility, risks, and fit to clinical needs in a controlled setting.
+
+#### Tech Stack
+```
+Language:
+- Python 3.12
+
+Frontend:
+- Streamlit 1.46.1
+
+Backend / ML:
+- spaCy
+- scispaCy
+- scikit-learn
+- Faker
+
+Large Language Models:
+- Azure OpenAI (GPT-4)
+- OpenAI Python SDK
+
+Data Handling:
+- pandas
+- numpy
+
+Infrastructure:
+- Secure research environment
+- NVIDIA GRID T4-1Q GPU
+
+Governance:
+- IRB-approved clinical data
+- De-identification pipeline
+```
